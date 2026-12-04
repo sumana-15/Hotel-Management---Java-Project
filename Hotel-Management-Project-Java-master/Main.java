@@ -582,7 +582,7 @@ public class Main {
         }        
             catch(Exception e)
             {
-                System.out.println("Not");
+                System.out.println("Not a valid input");
             }
     }
 }
