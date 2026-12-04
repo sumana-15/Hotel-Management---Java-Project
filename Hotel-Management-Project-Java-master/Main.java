@@ -582,7 +582,7 @@ public class Main {
         }        
             catch(Exception e)
             {
-                System.out.println("Not a ");
+                System.out.println("Not");
             }
     }
 }
